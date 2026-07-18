@@ -1,0 +1,83 @@
+{
+  "Python": [
+    {
+      "question": "Which keyword is used to define a function in Python?",
+      "options": ["func", "def", "function", "lambda"],
+      "answer": "def"
+    },
+    {
+      "question": "What data type is returned by the input() function?",
+      "options": ["int", "str", "float", "bool"],
+      "answer": "str"
+    },
+    {
+      "question": "Which of these is used to handle exceptions in Python?",
+      "options": ["try/except", "catch/throw", "on/error", "handle/raise"],
+      "answer": "try/except"
+    },
+    {
+      "question": "Which module is commonly used to work with JSON data in Python?",
+      "options": ["json", "pickle", "csv", "os"],
+      "answer": "json"
+    },
+    {
+      "question": "What is the output of len([1, 2, 3])?",
+      "options": ["2", "3", "4", "Error"],
+      "answer": "3"
+    }
+  ],
+  "General Knowledge": [
+    {
+      "question": "What is the capital of India?",
+      "options": ["Mumbai", "New Delhi", "Kolkata", "Chennai"],
+      "answer": "New Delhi"
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Jupiter", "Mars", "Saturn"],
+      "answer": "Mars"
+    },
+    {
+      "question": "Who wrote the Indian National Anthem?",
+      "options": ["Rabindranath Tagore", "Bankim Chandra", "Sarojini Naidu", "Mahatma Gandhi"],
+      "answer": "Rabindranath Tagore"
+    },
+    {
+      "question": "What is the largest ocean on Earth?",
+      "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+      "answer": "Pacific"
+    },
+    {
+      "question": "In which year did India gain independence?",
+      "options": ["1945", "1946", "1947", "1950"],
+      "answer": "1947"
+    }
+  ],
+  "Web Development": [
+    {
+      "question": "What does HTML stand for?",
+      "options": ["Hyper Trainer Marking Language", "HyperText Markup Language", "HyperText Modern Language", "None of these"],
+      "answer": "HyperText Markup Language"
+    },
+    {
+      "question": "Which tag is used to link an external CSS file?",
+      "options": ["<style>", "<script>", "<link>", "<css>"],
+      "answer": "<link>"
+    },
+    {
+      "question": "Which framework is Django built on?",
+      "options": ["Python", "PHP", "Java", "Ruby"],
+      "answer": "Python"
+    },
+    {
+      "question": "What does CSS stand for?",
+      "options": ["Cascading Style Sheets", "Creative Style Syntax", "Computer Style Sheets", "None of these"],
+      "answer": "Cascading Style Sheets"
+    },
+    {
+      "question": "Which HTTP method is used to submit form data securely?",
+      "options": ["GET", "POST", "PUT", "HEAD"],
+      "answer": "POST"
+    }
+  ]
+}
